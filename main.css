@@ -27,6 +27,9 @@ body{
 }
 
 .box{
+  width: 18vmin;
+  height: 18vmin;
+  font-size: 8vmin;
   background-color: #696969;
 }
 
