@@ -1,8 +1,3 @@
-:root{
-  --col: 3;
-  --row: 3;
-}
-
 .heading{
   text-align: center;
 }
@@ -17,28 +12,4 @@
 
 .p2-turn{
   text-align: right;
-}
-
-.play-grid{
-  display: grid;
-  width: 90vw;
-  height: auto;
-  grid-template-columns: repeat(var(--col), 1fr);
-  grid-template-rows: repeat(var(--row), 1fr);
-  text-align: center;
-}
-
-.sqr {
-  box-sizing: border-box;
-  aspect-ratio: 1 / 1;
-  padding: 5%;
-  font-size: 80%;
-  cursor: pointer;
-  background-color: #f0f0f0;
-  border: 0.5em solid #ccc;
-  border-radius: 6%;
-}
-
-.sqr:hover {
-  background-color: #e0e0e0;
 }
