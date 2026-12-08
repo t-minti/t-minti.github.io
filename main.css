@@ -1,5 +1,10 @@
-.heading{
+body{
   text-align: center;
+  background-color: #F5FFFA;
+}
+
+.heading{
+  
 }
 
 .score-board{
@@ -12,4 +17,19 @@
 
 .p2-turn{
   text-align: right;
+}
+
+.game{
+  width: 60vmin;
+  height: 60vmin;
+  display: flex;
+  justify-content: center;
+}
+
+.box{
+  background-color: #696969;
+}
+
+.box:hover{
+  background-color: #D3D3D3;
 }
