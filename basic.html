@@ -3,37 +3,29 @@
     <title>Tic Tac Toe</title>
     <link rel="stylesheet" href="main.css">
   </head>
-  <body>
-    <div class="heading">
-      <h1>Tic Tac Toe</h1>
-      <h2>Two Player Mode</h2>
-      <h4 id="roundCount">Round 1</h4>
+  
+<body>
+    <div class="msg-container hide">
+        <p id="msg">Winner</p>
+        <button id="new-btn">New Game</button>
     </div>
-    
-    <!--Scoreboard-->
-    <div class="score-board">
-      <div class="p1-turn" id="p1Turn">
-        <span class="p1">Player 1: </span>
-        <span class="score" id="p1Score">0</span>
-      </div>
-      <div class="p2-turn" id="p2Turn">
-        <span class="p2">Player 2: </span>
-        <span class="score" id="p2Score">0</span>
-      </div>
-    </div>
-
-    <!--game grid-->
-    <div class="game">
-      <button class="box"></button>
-      <button class="box"></button>
-      <button class="box"></button>
-      <button class="box"></button>
-      <button class="box"></button>
-      <button class="box"></button>
-      <button class="box"></button>
-      <button class="box"></button>
-      <button class="box"></button>
-    </div>
+    <main>
+        <h1>Tic Tac Toe</h1>
+        <div class="container">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+        <button id="reset">Reset Game</button>
+    </main>
     <script src="basic.js"></script>
   </body>
 <html>
