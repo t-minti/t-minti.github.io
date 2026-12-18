@@ -2,10 +2,11 @@
     margin: 0;
     padding: 0;
 }
+
 body {
-    background-color: lightcyan;
     text-align: center;
 }
+
 .container {
     height: 70vh;
     display: flex;
@@ -27,9 +28,14 @@ body {
     border: none;
     box-shadow: 0 0 1rem rgba(0,0,0,0.3);
     font-size: 8vmin;
-    color: red;
-    background-color: yellow;
+    color: black;
+    background-color: lightgray;
 }
+
+.box:hover {
+    background-color: darkgray;
+}
+
 #reset {
     padding: 1rem;
     font-size: 1.25rem;
@@ -38,9 +44,7 @@ body {
     border-radius: 1rem;
     border: none;
 }
-.box:hover {
-    background-color: chocolate;
-}
+
 #new-btn {
     padding: 1rem;
     font-size: 1.25rem;
